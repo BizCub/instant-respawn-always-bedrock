@@ -1,0 +1,23 @@
+{
+  "version": "0.1",
+  "minEngineVersion": "1.26.70",
+  "authors": [
+    "BizCub"
+  ],
+  "githubRepository": "BizCub/instant-respawn-always-bedrock",
+  "curseforgeProjectId": null,
+  "dependencies": {
+    "@minecraft/server": "2.1.0"
+  },
+  "behavior": {
+    "uuid": "e7720d97-eb35-46ea-b71e-198d8606a737",
+    "modules": [
+      {
+        "type": "script",
+        "language": "javascript",
+        "uuid": "c2233d23-579d-40a3-bb48-90ef14e6c9dc",
+        "entry": "scripts/main.js"
+      }
+    ]
+  }
+}
